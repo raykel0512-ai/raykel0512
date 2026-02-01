@@ -19,9 +19,6 @@
 </p>
 
 ## 📈 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=raykel0512&show_icons=true&theme=radical" alt="raykel0512's github stats" />
-</p>
 
 ---
 ## 🔗 Major Projects
